@@ -43,6 +43,25 @@ Internal platform · Arabic-first · finance, logistics, marketing, brand and ma
 
 ---
 
+## Impact
+
+Counted from the production warehouse on 9 Dec 2026. Store revenue stays private.
+
+| | |
+|---|---|
+| **740K orders · 283K customers · 500K abandoned carts** | All five stores, from December 2020 to today, in one warehouse that every team and Rasid read from |
+| **15,460 sales orders · 15,376 invoices · 547 credit notes** | Posted to Zoho Books with no manual entry since go-live on 25 Oct 2026, about **9,800 invoices a month** across the five stores |
+| **1,618 marketing bills · 45 gateway settlements** | Ad spend posted per store and platform, and payment-gateway settlements matched to orders |
+| **48% of 4,590 shipments re-weighed by the carrier** | The shipping audit found that carriers changed the weight on 2,190 shipments, the first time this was visible |
+| **147 orders split into 306 shipments** | Orders over four pieces split by the dictionary rules |
+| **6,761 post-purchase ratings, 4.68 / 5** | One per order, read next to the order it belongs to |
+| **4.15M WhatsApp messages** | Billing tracked across 8 business accounts |
+| **3,458 logged actions** | By finance and logistics staff, each one recorded by name |
+
+Rasid is in pilot with the brand team, and the WhatsApp campaigns are waiting for launch. Their numbers come later.
+
+---
+
 ## Architecture
 
 ### The engine and what it touches

@@ -13,6 +13,7 @@ Production systems I designed and built, mostly for the Saudi market. **The code
 
 | Project | What it is | Tags | Read |
 |---|---|---|---|
+| [**Qusah Engine**](qusah-engine/README.md) | The operations engine behind five Saudi e-commerce brands. Salla orders flow into BigQuery, then into Zoho Books, OTO shipment splitting and WhatsApp campaigns, with Rasid, an AI agent in ClickUp, answering every team from the same data. | `e-commerce` `integrations` `ai-agent` `typescript` `bigquery` `claude` | [EN](qusah-engine/README.md) · [AR](qusah-engine/README.ar.md) |
 | [**Sandlee**](sandlee/README.md) | On-demand services marketplace: client app, provider app, admin dashboard and website on one backend. The card is held at quote acceptance and captured on job completion. In-app calls, Arabic-first, hosted in Riyadh. | `marketplace` `payments` `react-native` `node.js` `postgresql` `oracle-cloud` | [EN](sandlee/README.md) · [AR](sandlee/README.ar.md) |
 | [**Mowazana**](mowazana/README.md) | Multi-tenant SaaS ERP and POS: sales, purchases, inventory, double-entry books, ZATCA Phase 2 e-invoicing with a per-tenant hash chain, subscription billing and an Arabic AI support assistant. | `saas` `erp` `zatca` `laravel` `react` `aws` | [EN](mowazana/README.md) · [AR](mowazana/README.ar.md) |
 | [**Mo3an**](mo3an/README.md) | Installment finance and collections back-office. Contracts generate their own schedule and three Arabic PDFs, payments post in locked transactions, and the treasury balance is summed from the ledger. | `fintech` `ledger` `node.js` `prisma` `next.js` | [EN](mo3an/README.md) · [AR](mo3an/README.ar.md) |
@@ -34,6 +35,8 @@ Want a walkthrough of any of them? **[HazemSalama108@gmail.com](mailto:HazemSala
 # دراسات حالة — حازم سلامة
 
 أنظمة حقيقية صممتها وبنيتها، أغلبها للسوق السعودي. **الشيفرة ملك لعملائي وليست منشورة.** كل دراسة تشرح المشكلة والمعمارية بالمخططات والقرارات خلفها وشاشات حقيقية، بالعربية والإنجليزية.
+
+**محرك قصة:** محرك العمليات خلف خمس علامات سعودية للتجارة الإلكترونية. طلبات سلة تدخل BigQuery، ومنها إلى Zoho Books وتقسيم شحنات OTO وحملات واتساب، وراصد وكيل ذكي داخل ClickUp يجيب كل فريق من البيانات نفسها. [اقرأ بالعربية](qusah-engine/README.ar.md)
 
 **سندلي:** منصة خدمات عند الطلب. تطبيق للعميل وتطبيق للمنشأة ولوحة إدارة وموقع على خادم واحد. يُحجز المبلغ عند قبول العرض ويُلتقط عند اكتمال الخدمة، مع مكالمات داخل التطبيق، والعربية أولاً، والاستضافة في الرياض. [اقرأ بالعربية](sandlee/README.ar.md)
 
